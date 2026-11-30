@@ -10,6 +10,9 @@ module regfile (
     output wire [31:0] rdata2
 );
     reg [31:0] regs [31:0];   // 32 registers, each 32 bits
+        integer i;
+    initial for (i = 0; i < 32; i = i + 1) regs[i] = 32'd0;
+    
 
     // Write: happens on the clock edge
     always @(posedge clk) begin
