@@ -1,0 +1,178 @@
+00700413  // 0x00: li   s0, 7
+FFD00493  // 0x04: li   s1, -3
+00200913  // 0x08: li   s2, 2
+00100E13  // 0x0C: li   t3, 1
+009402B3  // 0x10: add  t0, s0, s1
+00400313  // 0x14: li   t1, 4
+28629E63  // 0x18: bne  t0, t1, fail
+00200E13  // 0x1C: li   t3, 2
+409402B3  // 0x20: sub  t0, s0, s1
+00A00313  // 0x24: li   t1, 10
+28629663  // 0x28: bne  t0, t1, fail
+00300E13  // 0x2C: li   t3, 3
+009472B3  // 0x30: and  t0, s0, s1
+00500313  // 0x34: li   t1, 5
+26629E63  // 0x38: bne  t0, t1, fail
+00400E13  // 0x3C: li   t3, 4
+009462B3  // 0x40: or   t0, s0, s1
+FFF00313  // 0x44: li   t1, -1
+26629663  // 0x48: bne  t0, t1, fail
+00500E13  // 0x4C: li   t3, 5
+009442B3  // 0x50: xor  t0, s0, s1
+FFA00313  // 0x54: li   t1, -6
+24629E63  // 0x58: bne  t0, t1, fail
+00600E13  // 0x5C: li   t3, 6
+012412B3  // 0x60: sll  t0, s0, s2
+01C00313  // 0x64: li   t1, 28
+24629663  // 0x68: bne  t0, t1, fail
+00700E13  // 0x6C: li   t3, 7
+0124D2B3  // 0x70: srl  t0, s1, s2
+40000337  // 0x74: lui  t1, 0x40000
+FFF30313  // 0x78: addi t1, t1, -1
+22629C63  // 0x7C: bne  t0, t1, fail
+00800E13  // 0x80: li   t3, 8
+4124D2B3  // 0x84: sra  t0, s1, s2
+FFF00313  // 0x88: li   t1, -1
+22629463  // 0x8C: bne  t0, t1, fail
+00900E13  // 0x90: li   t3, 9
+0084A2B3  // 0x94: slt  t0, s1, s0
+00100313  // 0x98: li   t1, 1
+20629C63  // 0x9C: bne  t0, t1, fail
+00A00E13  // 0xA0: li   t3, 10
+0084B2B3  // 0xA4: sltu t0, s1, s0
+00000313  // 0xA8: li   t1, 0
+20629463  // 0xAC: bne  t0, t1, fail
+00B00E13  // 0xB0: li   t3, 11
+FF640293  // 0xB4: addi t0, s0, -10
+FFD00313  // 0xB8: li   t1, -3
+1E629C63  // 0xBC: bne  t0, t1, fail
+00C00E13  // 0xC0: li   t3, 12
+00F4F293  // 0xC4: andi t0, s1, 15
+00D00313  // 0xC8: li   t1, 13
+1E629463  // 0xCC: bne  t0, t1, fail
+00D00E13  // 0xD0: li   t3, 13
+01046293  // 0xD4: ori  t0, s0, 16
+01700313  // 0xD8: li   t1, 23
+1C629C63  // 0xDC: bne  t0, t1, fail
+00E00E13  // 0xE0: li   t3, 14
+FFF44293  // 0xE4: xori t0, s0, -1
+FF800313  // 0xE8: li   t1, -8
+1C629463  // 0xEC: bne  t0, t1, fail
+00F00E13  // 0xF0: li   t3, 15
+0004A293  // 0xF4: slti t0, s1, 0
+00100313  // 0xF8: li   t1, 1
+1A629C63  // 0xFC: bne  t0, t1, fail
+01000E13  // 0x100: li   t3, 16
+00843293  // 0x104: sltiu t0, s0, 8
+00100313  // 0x108: li   t1, 1
+1A629463  // 0x10C: bne  t0, t1, fail
+01100E13  // 0x110: li   t3, 17
+00441293  // 0x114: slli t0, s0, 4
+07000313  // 0x118: li   t1, 112
+18629C63  // 0x11C: bne  t0, t1, fail
+01200E13  // 0x120: li   t3, 18
+01C4D293  // 0x124: srli t0, s1, 28
+00F00313  // 0x128: li   t1, 15
+18629463  // 0x12C: bne  t0, t1, fail
+01300E13  // 0x130: li   t3, 19
+4014D293  // 0x134: srai t0, s1, 1
+FFE00313  // 0x138: li   t1, -2
+16629C63  // 0x13C: bne  t0, t1, fail
+01400E13  // 0x140: li   t3, 20
+000012B7  // 0x144: lui  t0, 1
+7FF00313  // 0x148: li   t1, 2047
+00630333  // 0x14C: add  t1, t1, t1
+00230313  // 0x150: addi t1, t1, 2
+16629063  // 0x154: bne  t0, t1, fail
+01500E13  // 0x158: li   t3, 21
+00000297  // 0x15C: auipc t0, 0
+00000397  // 0x160: auipc t2, 0
+405382B3  // 0x164: sub  t0, t2, t0
+00400313  // 0x168: li   t1, 4
+14629463  // 0x16C: bne  t0, t1, fail
+01600E13  // 0x170: li   t3, 22
+04902023  // 0x174: sw   s1, 64(x0)
+04002283  // 0x178: lw   t0, 64(x0)
+FFD00313  // 0x17C: li   t1, -3
+12629A63  // 0x180: bne  t0, t1, fail
+01700E13  // 0x184: li   t3, 23
+0AB00993  // 0x188: li   s3, 171
+05300423  // 0x18C: sb   s3, 72(x0)
+04804283  // 0x190: lbu  t0, 72(x0)
+0AB00313  // 0x194: li   t1, 171
+10629E63  // 0x198: bne  t0, t1, fail
+01800E13  // 0x19C: li   t3, 24
+04800283  // 0x1A0: lb   t0, 72(x0)
+FAB00313  // 0x1A4: li   t1, -85
+10629663  // 0x1A8: bne  t0, t1, fail
+01900E13  // 0x1AC: li   t3, 25
+FFE00A13  // 0x1B0: li   s4, -2
+05401623  // 0x1B4: sh   s4, 76(x0)
+04C05283  // 0x1B8: lhu  t0, 76(x0)
+00010337  // 0x1BC: lui  t1, 0x10
+FFE30313  // 0x1C0: addi t1, t1, -2
+0E629863  // 0x1C4: bne  t0, t1, fail
+01A00E13  // 0x1C8: li   t3, 26
+04C01283  // 0x1CC: lh   t0, 76(x0)
+FFE00313  // 0x1D0: li   t1, -2
+0E629063  // 0x1D4: bne  t0, t1, fail
+01B00E13  // 0x1D8: li   t3, 27
+053008A3  // 0x1DC: sb   s3, 81(x0)
+05002283  // 0x1E0: lw   t0, 80(x0)
+0000B337  // 0x1E4: lui  t1, 0xB
+B0030313  // 0x1E8: addi t1, t1, -1280
+0C629463  // 0x1EC: bne  t0, t1, fail
+01C00E13  // 0x1F0: li   t3, 28
+0C940063  // 0x1F4: beq  s0, s1, fail
+00840463  // 0x1F8: beq  s0, s0, ok28
+0B80006F  // 0x1FC: j    fail
+01D00E13  // 0x200: li   t3, 29
+0A841863  // 0x204: bne  s0, s0, fail
+00941463  // 0x208: bne  s0, s1, ok29
+0A80006F  // 0x20C: j    fail
+01E00E13  // 0x210: li   t3, 30
+0A944063  // 0x214: blt  s0, s1, fail
+0084C463  // 0x218: blt  s1, s0, ok30
+0980006F  // 0x21C: j    fail
+01F00E13  // 0x220: li   t3, 31
+0884D863  // 0x224: bge  s1, s0, fail
+00845463  // 0x228: bge  s0, s0, ok31
+0880006F  // 0x22C: j    fail
+02000E13  // 0x230: li   t3, 32
+0884E063  // 0x234: bltu s1, s0, fail
+00946463  // 0x238: bltu s0, s1, ok32
+0780006F  // 0x23C: j    fail
+02100E13  // 0x240: li   t3, 33
+06947863  // 0x244: bgeu s0, s1, fail
+0084F463  // 0x248: bgeu s1, s0, ok33
+0680006F  // 0x24C: j    fail
+02200E13  // 0x250: li   t3, 34
+00000293  // 0x254: li   t0, 0
+068000EF  // 0x258: jal  ra, func
+02A00313  // 0x25C: li   t1, 42
+04629A63  // 0x260: bne  t0, t1, fail
+02300E13  // 0x264: li   t3, 35
+00000397  // 0x268: auipc t2, 0
+054000EF  // 0x26C: jal  ra, func
+407082B3  // 0x270: sub  t0, ra, t2
+00800313  // 0x274: li   t1, 8
+02629E63  // 0x278: bne  t0, t1, fail
+02400E13  // 0x27C: li   t3, 36
+00000397  // 0x280: auipc t2, 0
+00C380E7  // 0x284: jalr ra, t2, 12
+02C0006F  // 0x288: j    fail
+407082B3  // 0x28C: sub  t0, ra, t2
+00800313  // 0x290: li   t1, 8
+02629063  // 0x294: bne  t0, t1, fail
+02500E13  // 0x298: li   t3, 37
+00140013  // 0x29C: addi x0, s0, 1
+40840333  // 0x2A0: sub  t1, s0, s0
+000002B3  // 0x2A4: add  t0, x0, x0
+00629663  // 0x2A8: bne  t0, t1, fail
+00100513  // 0x2AC: li   a0, 1
+00C0006F  // 0x2B0: j    done
+FFF00513  // 0x2B4: li   a0, -1
+000E0593  // 0x2B8: mv   a1, t3
+0000006F  // 0x2BC: j    done
+02A00293  // 0x2C0: li   t0, 42
+00008067  // 0x2C4: ret
